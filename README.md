@@ -203,8 +203,8 @@ A full-stack storefront focused on discovering and purchasing Indian handicrafts
 ## 📈 GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sagar521121&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar521121&layout=compact&hide_border=true&langs_count=8" alt="Most used languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Sagar521121&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sagar521121&layout=compact&hide_border=true&langs_count=8" alt="Most used languages">
 </p>
 
 <p align="center">
